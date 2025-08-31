@@ -1,0 +1,103 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #ffb6c1, #ff69b4, #db7093);
+    -fx-font-family: "Comic Sans MS", "Brush Script MT", cursive, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #fff0f5;
+}
+
+.scroll-pane {
+    -fx-background: transparent;
+    -fx-padding: 15;
+}
+
+.flow-pane {
+    -fx-min-width: 500px;
+    -fx-min-height: 400px;
+    -fx-background-color: rgba(255, 182, 193, 0.85);
+    -fx-background-radius: 20;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(255,105,180,0.5), 15, 0, 0, 5);
+}
+
+.image-view {
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255,20,147,0.4), 6, 0, 0, 3);
+    -fx-background-radius: 20;
+    -fx-background-color: #ffebf0;
+    -fx-padding: 6;
+    -fx-border-radius: 20;
+    -fx-border-color: transparent;
+    -fx-border-width: 3;
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+    -fx-transition: all 0.25s ease;
+}
+
+.image-view:hover {
+    -fx-effect: dropshadow(gaussian, rgba(255,20,147,0.7), 20, 0, 0, 6);
+    -fx-border-color: #ff1493;
+    -fx-scale-x: 1.15;
+    -fx-scale-y: 1.15;
+}
+
+.button {
+    -fx-background-color: #ff69b4;
+    -fx-text-fill: #fff;
+    -fx-font-weight: 700;
+    -fx-background-radius: 30;
+    -fx-padding: 10 25 10 25;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(255,105,180,0.6), 6, 0, 0, 2);
+    -fx-transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    -fx-background-color: #db7093;
+}
+
+.hbox {
+    -fx-padding: 20;
+    -fx-background-color: rgba(255,182,193,0.9);
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(255,20,147,0.4), 10, 0, 0, 3);
+    -fx-alignment: center;
+    -fx-spacing: 15;
+}
+
+.text-field {
+    -fx-font-size: 16px;
+    -fx-padding: 10 15 10 15;
+    -fx-background-radius: 25;
+    -fx-border-radius: 25;
+    -fx-border-color: #ff69b4;
+    -fx-border-width: 2;
+    -fx-prompt-text-fill: #ffc0cb;
+    -fx-text-fill: #c71585;
+    -fx-background-color: #fff0f5;
+    -fx-focus-color: #ff1493;
+    -fx-faint-focus-color: transparent;
+    -fx-effect: dropshadow(gaussian, rgba(255,105,180,0.5), 8, 0, 0, 0);
+}
+
+.photo-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #ff1493;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(255,182,193,0.8), 2, 0, 0, 1);
+    -fx-padding: 4 0 0 0;
+    -fx-alignment: center;
+}
+
+.photo-border {
+    -fx-border-color: #ff69b4;
+    -fx-border-width: 3px;
+    -fx-border-radius: 10px;
+    -fx-padding: 5px;
+}
+
+.gallery-header {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff1493;
+    -fx-effect: dropshadow(gaussian, rgba(255,20,147,0.7), 6, 0, 0, 3);
+}
